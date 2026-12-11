@@ -7,14 +7,6 @@
     {
       "source": "/programma/",
       "destination": "/index.html"
-    },
-    {
-      "source": "/shokovye-travmy",
-      "destination": "/shokovye-travmy.html"
-    },
-    {
-      "source": "/shokovye-travmy/",
-      "destination": "/shokovye-travmy.html"
     }
   ]
 }
